@@ -9,16 +9,16 @@ const projectCategories = {
       image: "img/space_invaders_neu1.webp",
   },
   {
-      title: "RC-Car mit WiFi (abgebrochen)", 
-      description: "Ein ferngesteuertes Auto über WLAN.",
-      specs: ["1x ESP8266", "4x DC-Motoren", "1x L298N", "App-gesteuert"],
-      date: "Juni 2025",
-      image: "img/rc_car1.webp",
+      title: "Präsentations Klicker mit ESP32 auch als F13 und F14 Tasten nutzbar", 
+      description: "Ein einfacher Klicker für Präsentationen, per bluetooth gesteuert mit einem Touch sensor.",
+      specs: ["1x ESP32", "2x TTP223B"],
+      date: "8.8.2025",
+      image: "img/esp32_klicker1.webp",
       
   },
   {
       title: "Flappybird",
-      description: "Ähnlich wie Space Invaders ein Fun-Spielzeug für zwischendurch.",
+      description: "Flappybird Spiel mit dem ESP32.",
       specs: ["1x ESP32","1x Steckbrett","0.96\" I2C OLED","1x Button"],
       date: "1.8.2025",
       image: "img/Flappybird1.webp",
@@ -26,15 +26,15 @@ const projectCategories = {
       image3: "img/Videos/Flappybird3.mp4",
       videoThumbnail: "img/Thumbnail/Flappybird3.webp"
   },
-  {
-      title: "ESP32 Access Point",
-      description: "Ein ESP32 der einen WiFi Access Point erstelltt. Es ist ein einfaches Projekt um die WiFi Fähigkeiten des ESP32 zu testen.",
-      specs: ["1x ESP32", "WiFi Access Point"],
-      date: "10.8.2025",
-      image: "img/esp_ap1.webp",
+  //{
+    //  title: "ESP32 Chat",
+      //description: "Ein ESP32 der einen WiFi Chat Server betreibt.",
+      //specs: ["1x ESP32"],
+      //date: "10.8.2025",
+      //image: "img/esp_chat1.webp",
 
 
-  },
+  //},
   {
       title: "ESP8266 Licht an und aus schalten",
       description: "Ein ESP8266 schaltet ein Licht ein und aus.(das bild ist von https://github.com/Enjoy-Mechatronics/ESP8266-Smart-Switch)",
@@ -43,14 +43,23 @@ const projectCategories = {
       image: "img/Circuit-Diagram.webp",
       
   },
-  //{
-      //title: "ESP32-C3 1,54Inch E-Ink Display von Waveshare",
-      //description: "ESP32-C3 1,54 Zoll E-Ink Display Es ist ein einfaches Projekt für den ESP32-C3  bsp. die Uhrzeit zuzeigen.", 
-      //specs: ["1x ESP32-C3", "1x 1,54 Zoll E-Ink Display von Waveshare"],
-      //date: "15.8.2025",
-      //image: "img/esp32_c3_eink1.webp",
+  {
+      title: "ESP8266 Deauther",
+      description: "Ein ESP8266 death Github",
+      specs: ["1x ESP8266"],
+      date: "12.8.2025",
+      image: "img/esp_deauther1.webp",
+
+
+  },
+  {
+      title: "ESP32-C3 1,54Inch E-Ink Display von Waveshare",
+      description: "ESP32-C3 1,54 Zoll E-Ink Display Es ist ein einfaches Projekt für den ESP32-C3  bsp. die Uhrzeit zuzeigen. Idee von (@VolosProjects auf YouTube).", 
+      specs: ["1x ESP32-C3", "1x 1,54 Zoll E-Ink Display von Waveshare"],
+      date: "15.8.2025",
+      image: "img/esp32_c3_eink1.webp",
       
-  //},
+  },
   ],
      "Raspberry Pi Pico 2/Pico WH": [
   {
@@ -91,13 +100,23 @@ const projectCategories = {
       image3: "img/pico_uhr3.webp",
   
   },
-  //{
-    //title: "Namens schild mit einem E-Ink Display.",
-    //description:"Ein  Pi Pico das mit einem E-Ink Display mit meinem Namen",
-    //date: "22.5.26",
-    //specs:["Pi Pico alle versionen", "E-Ink Display",],
-    //image: "img/pico_namensschild1.webp"
-  //},
+  {
+      title: "Namens schild mit einem E-Ink Display.",
+      description:"Ein  Pi Pico das mit einem E-Ink Display mit meinem Namen",
+      date: "22.5.26",
+      specs:["Pi Pico alle versionen", "E-Ink Display",],
+      image: "img/pico_namensschild1.webp",
+      image2: "img/pico_namensschild2.webp",
+      image3: "img/pico_namensschild3.webp",
+   },
+    {
+      title: "RP2350 Board von Waveshare (Pi Pico 2) Emulatoren",
+      description: "GitHub REPO hat mir die aufmerksamkeit auf das Waveshare RP2350 Board gebracht.Ich nutze es als Emulatoren Hub für GBA, NES, SMS und GB per Bootloader. Es ist ein lustiges Projekt, https://github.com/fhoedemakers/pico-bootLoader",
+      date: "8.8.2026",
+      specs: ["RP2350 Board von Waveshare", "Bootloader", "GBA Emulator", "NES Emulator", "SMS Emulator"],
+      image: "img/pico_rp2350_1.webp",
+      image2: "img/pico_rp2350_2.webp",
+    },  
   ],
   
   
@@ -128,7 +147,7 @@ const projectCategories = {
       image2: "img/Servo2.webp", 
   },
   //{
-      //title: "Arduino UNO R3 - RGB-LED- Selber steuern",
+    //  title: "Arduino UNO R3 - RGB-LED- Selber steuern",
       //description: "Ein Arduino UNO R3 der eine RGB-LED steuert. Es ist ein einfaches Projekt dazu ist ein 0.92\" SPI OLED verbunden der die HEX-Werte anzeigt.",
       //specs: ["1x Arduino UNO R3", "1x RGB-LED", "1x 0.92\" SPI OLED","1x Potentiometer"],
       //date: "19.7.2025",
@@ -137,7 +156,17 @@ const projectCategories = {
   ],
 
   
-  "Raspberry Pi's": [
+  "Raspberry Pi's ": [
+  {
+      title: "Raspberry Pi Lite with E-Ink Display (Universal)",
+      description: "Ich habe ein E-Ink Display übrig gehabt dabei ist mir eigefallen ich habe vom besten Lehrer der welt ein Pi 2 übrig gehabt. Ich habe das E-Ink Display mit dem Pi 2 verbunden und bissel mit python gecodet und Zack ich kann Pi OS lite mit eiem E-Ink nutzen.",
+      specs: ["1x Raspberry Pi 2", "1x E-Ink Display", "1x Micro SD Karte Min 8GB"],
+      date: "15.8.2025",
+      image: "img/pi2_eink3.webp",
+      image3: "img/Videos/pi2_eink3.mp4",
+      videoThumbnail: "img/Thumbnail/pi2_eink3.webp",
+    },
+
   {
       title: "Raspberry Pi 5",
       description: "Server tool für ein Minecraft Server, man kann damit den Server starten, stoppen und neustarten. Es zeigt auch die Server Konsole man kann mit modifikationen auch speielen.",
@@ -155,13 +184,24 @@ const projectCategories = {
       date: "15.8.2025",
       image: "img/pi_zero2w1.webp",
   },
-  //{
-      //title: "Pwny (Pwnagotchi)",
-      //description: "Ein Rasberry Pi Zero 2W der WiFi Pakete abfängt die man später ablesen kann",
-      //specs: ["1x Raspberry Pi Zero 2W", "1x 16GB Micro SD-Kart", ""],
-      //date: "29.4.26"
+  {
+      title: "Pwny (Pwnagotchi)",
+      description: "Ein Rasberry Pi Zero 2W der WiFi Pakete abfängt die man später ablesen kann (nutzbar auch auf anderen Raspberry Pi's).",
+      specs: ["1x Raspberry Pi Zero 2W", "1x 16GB Micro SD-Kart", ""],
+      date: "29.4.26",
+      image: "img/pwny1.webp",
+      image2: "img/pwny2.webp",
 
-  //}, 
+
+  }, 
+  {
+      title: "Raspberry Pi Zero 2W Bjorn's WiFi Wiking not mine picture",
+      description: "Bjorn",
+      specs: ["Bjorn", "Bjorn", "Bjorn"],
+      date: "Bjorn",
+      image: "img/pi_zero2w_bjorn1.webp",
+  },
+
   {
       title: "Raspberry Pi 2",
       description: "Ich habe ein Raspberry PI 2 von meinem Klassen Lehrer bekommen! Ich habe nur basic sachen mit dem PI image gemacht, wie z.B. Recalbox installiert und ein bisschen mit PI OS rumgespielt. Ich habe auch ein bisschen mit Python und GPIO Pins rumgespielt, aber nichts großes gemacht.",
@@ -171,6 +211,7 @@ const projectCategories = {
       image2: "img/raspberry_pi2.webp",
       image3: "img/raspberry_pi2.webp",
   },
+
   ],
   
   
@@ -198,14 +239,14 @@ const projectCategories = {
       image: "img/j5_mod1.webp",
       image2: "img/j5_mod2.webp",
   },
-  //{
-      //title:"Microsoft Lumia 640 Modding",
-      //description: "Modifizierter Microsoft Lumia 640 mit neuer Software.(Bootloader entsperrt.) Jailbreak ist Benötigt. Guide: https://www.youtube.com/watch?v=Uz0npcZxet8&t=576s Es werden 2 Custom Softwares, Insterliert Per Appdloyer CMD Injector und Live Store damit funktioniert der Microsoft Store inkulusive custom Apps, Wie Youtbe oder Discord",
-      //specs: ["Microsoft Lumia 640/Jedes Lumia", "PC ", "Jailbreak", ""],
-      //date: "20.12.2025",
-      //image: "img/lumia640_mod1.webp",
-      //image2: "img/lumia640_mod2.webp",
-  //}
+  {
+      title:"Microsoft Lumia 640 Modding",
+      description: "Modifizierter Microsoft Lumia 640 mit neuer Software.(Bootloader entsperrt.) Jailbreak ist Benötigt. Guide: https://www.youtube.com/watch?v=Uz0npcZxet8&t=576s Es werden 2 Custom Softwares, Insterliert Per Appdloyer CMD Injector und Live Store damit funktioniert der Microsoft Store inkulusive custom Apps, Wie Youtbe oder Discord",
+      specs: ["Microsoft Lumia 640", "PC ", "Jailbreak", ""],
+      date: "20.12.2025",
+      image: "img/lumia640_mod1.webp",
+      image2: "img/lumia640_mod2.webp",
+  }
   ],  
   
   
@@ -294,14 +335,18 @@ const translations = {
   //ESP Projekte
   "Space Invaders - aktualisierter Bau": { en: "Space Invaders - Updated Build" },
   "Space Invaders mit OLED-Display und Potentiometer aktualisierter.": { en: "Space Invaders with OLED display and updated potentiometer." },
-  "RC-Car mit WiFi (abgebrochen)": { en: "RC Car with WiFi (Discontinued)" },
-  "Ein ferngesteuertes Auto über WLAN.": { en: "A remote controlled car via WiFi." },
+  "Präsentations Klicker mit ESP32 auch als F13 und F14 Tasten nutzbar": { en: "Presentation Clicker with ESP32 also usable as F13 and F14 keys" },
+  "Ein einfacher Klicker für Präsentationen, per bluetooth gesteuert mit einem Touch sensor.": { en: "A simple clicker for presentations, controlled via Bluetooth with a touch sensor." },
   "Flappybird": { en: "Flappybird" },
-  "Ähnlich wie Space Invaders ein Fun-Spielzeug für zwischendurch.": { en: "Similar to sSpace Invaders, a fun toy to play with." },
+  "Flappybird Spiel mit dem ESP32.": { en: "Flappybird game with the ESP32." },
   "ESP8266 Licht an und aus schalten": { en: "ESP8266 Light On/Off" },
   "Ein ESP8266 schaltet ein Licht ein und aus.(das bild ist von https://github.com/Enjoy-Mechatronics/ESP8266-Smart-Switch)": { en: "An ESP8266 that turns a light on and off.(the image is from https://github.com/Enjoy-Mechatronics/ESP8266-Smart-Switch)" },
-  "ESP32 Access Point": { en: "ESP32 Access Point" },
-  "Ein ESP32 der einen WiFi Access Point erstelltt. Es ist ein einfaches Projekt um die WiFi Fähigkeiten des ESP32 zu testen.": { en: "An ESP32 that creates a WiFi Access Point. It's a simple project to test the WiFi capabilities of the ESP32." },
+  "ESP32 Chat": { en: "ESP32 Chat" },
+  "Ein ESP32 der einen WiFi Chat Server betreibt.": { en: "An ESP32 that runs a WiFi Chat Server." },
+  "ESP8266 Deauther": { en: "ESP8266 Deauther" },
+  "Ein ESP8266 death Github": { en: "An ESP8266 Deauther tool on Github." },
+  "ESP32-C3 1,54Inch E-Ink Display von Waveshare": { en: "ESP32-C3 1.54 Inch E-Ink Display from Waveshare" },
+  "ESP32-C3 1,54 Zoll E-Ink Display Es ist ein einfaches Projekt für den ESP32-C3  bsp. die Uhrzeit zuzeigen. Idee von (@VolosProjects auf YouTube).": { en: "ESP32-C3 1.54 inch E-Ink Display. It's a simple project for the ESP32-C3 to display the time, for example. Idea from (@VolosProjects on YouTube)." },
   //Arduino UNO R3
   "LED-Roulette": { en: "LED Roulette" },
   "5 LEDs mit Zufallswurf.": { en: "5 LEDs with random selection." },
@@ -309,12 +354,18 @@ const translations = {
   "Space Invaders mit OLED-Display und Potentiometer. Alte Version hier ohne, weil mein Potentiometer kaputt ging :(": { en: "Space Invaders with OLED display and potentiometer. Old version without it because my potentiometer broke :(" },
   "Servo Gate": { en: "Servo Gate" },
   "Ein gate das mit einem ultraschall sensor geöffnet und geschlossen wird. Es ist mehr ein Test ob die Servos funktionieren, aber es ist trotzdem ganz lustig geworden.": { en: "A gate that is opened and closed with an ultrasonic sensor. It is more of a test to see if the servos work, but it was still quite fun." },
+  "Arduino UNO R3 - RGB-LED- Selber steuern": { en: "Arduino UNO R3 - Control RGB LED Yourself" },
+  "Ein Arduino UNO R3 der eine RGB-LED steuert. Es ist ein einfaches Projekt dazu ist ein 0.92\" SPI OLED verbunden der die HEX-Werte anzeigt.": { en: "An Arduino UNO R3 that controls an RGB LED. It's a simple project with a 0.92SPI OLED connected that displays the HEX values." },
   //Raspberry Pi Zero 2W
   "Raspberry Pi Zero 2W P4wnP1 A.L.O.A.": { en: "Raspberry Pi Zero 2W P4wnP1 A.L.O.A." },
-  "Ein Raspberry Pi Zero 2W mit P4wnP1 A.L.O.A. installiert. Es ist ein Tool für Penetrationstests und kann als USB-Gadget fungieren, um verschiedene Angriffe durchzuführen.": { en: "A Raspberry Pi Zero 2W with P4wnP1 A.L.O.A. installed. It is a tool for penetration testing and can function as a USB gadget to perform various attacks." }, 
+  "Raspberry Pi Lite with E-Ink Display (Universal)": {en : "Raspberry Pi Lite with E-Ink Display (Universal)"},
+  "Ich habe ein E-Ink Display übrig gehabt dabei ist mir eigefallen ich habe vom besten Lehrer der welt ein Pi 2 übrig gehabt. Ich habe das E-Ink Display mit dem Pi 2 verbunden und bissel mit python gecodet und Zack ich kann Pi OS lite mit eiem E-Ink nutzen.": { en: "I had an E-Ink display left over and it occurred to me that I had a Pi 2 left over from the best teacher in the world. I connected the E-Ink display to the Pi 2 and coded a bit with Python, and voila, I can use Pi OS Lite with an E-Ink display." },
+   "Ein Raspberry Pi Zero 2W mit P4wnP1 A.L.O.A. installiert. Es ist ein Tool für Penetrationstests und kann als USB-Gadget fungieren, um verschiedene Angriffe durchzuführen.": { en: "A Raspberry Pi Zero 2W with P4wnP1 A.L.O.A. installed. It is a tool for penetration testing and can function as a USB gadget to perform various attacks." }, 
   "Pwny (Pwnagotchi)": { en: "Pwny (Pwnagotchi)"},
-  "Ein Rasberry Pi Zero 2W der WiFi Pakete abfängt die man später ablesen kann": { en: " A Raspberry Zero 2 that cathes WiFi data and converts them to readeble data"},
-  
+  "Ein Rasberry Pi Zero 2W der WiFi Pakete abfängt die man später ablesen kann (nutzbar auch auf anderen Raspberry Pi's).": { en: "A Raspberry Pi Zero 2W that intercepts WiFi packets that can be read later (also usable on other Raspberry Pis)." },
+  "Raspberry Pi Zero 2W Bjorn's WiFi Wiking": { en: "Raspberry Pi Zero 2W Bjorn's WiFi Wiking" },
+  "Bjorn": { en: "Bjorn" },
+
   //Raspberry Pi Pico 2
   "Raspberry Pi Pico 2": { en: "Raspberry Pi Pico 2" },
   "Eine einafaches an und aus der eingebauten LED mit MicroPython.": { en: "A simple on and off of the built-in LED with MicroPython." },
@@ -328,12 +379,16 @@ const translations = {
   //Raspberry pico namens schild
   "Namens schild mit einem E-Ink Display.": { en: "an Name Tag with an E-Ink Display" },
   "Ein  Pi Pico das mit einem E-Ink Display mit meinem Namen": { en:"An Pi Pico that has an E-Ink Display  with my name" },
+  //Raspberry pico RP2350 Board
+  "RP2350 Board von Waveshare (Pi Pico 2) Emulatoren": { en: "RP2350 Board from Waveshare (Pi Pico 2) Emulators" },
+  "GitHub REPO hat mir die aufmerksamkeit auf das Waveshare RP2350 Board gebracht.Ich nutze es als Emulatoren Hub für GBA, NES, SMS und GB per Bootloader. Es ist ein lustiges Projekt, https://github.com/fhoedemakers/pico-bootLoader": { en: "GitHub REPO has brought my attention to the Waveshare RP2350 Board. I use it as an emulator hub for GBA, NES, SMS and GB via bootloader. It's a fun project, https://github.com/fhoedemakers/pico-bootLoader" },
   //PI2
   "Raspberry Pi 2": { en: "Raspberry Pi 2" },
   //Projekt Raspberry Pi 2
   "Ich habe ein Raspberry PI 2 von meinem Klassen Lehrer bekommen! Ich habe nur basic sachen mit dem PI image gemacht, wie z.B. Recalbox installiert und ein bisschen mit PI OS rumgespielt. Ich habe auch ein bisschen mit Python und GPIO Pins rumgespielt, aber nichts großes gemacht.": { en: "I got a Raspberry Pi 2 from my class teacher! I only did basic stuff with the Pi image, like installing Recalbox and playing around with Pi OS. I also played a bit with Python and GPIO pins, but didn't do anything big." },
   //PI 5
   "Raspberry Pi 5": { en: "Raspberry Pi 5" },
+
   //Projekte Raspberry Pi 5
   "Server tool für ein Minecraft Server, man kann damit den Server starten, stoppen und neustarten. Es zeigt auch die Server Konsole man kann mit modifikationen auch speielen.": { en: "Server tool for a Minecraft server, you can use it to start, stop, and restart the server. It also shows the server console and you can play with modifications." },
   //Modding
@@ -343,6 +398,8 @@ const translations = {
   "Modifizierter Samsung S6 Edge mit neuer Software.(Unoffical Custom ROM LineageOS Andorid 11 mit Gapps) OEM entsperrt. Bootloader entsperrt. Odin ist Benötigt.": { en: "Modified Samsung S6 Edge with new software. (Unofficial Custom ROM LineageOS Android 11 with Gapps) OEM unlocked. Bootloader unlocked. Odin required." },
   "Samsung J5  Modding": { en: "Samsung J5 Modding" },
   "Modifizierter Samsung J5 mit neuer Software.(Unoffical Custom ROM LineageOS Andorid 11 mit Gapps) OEM entsperrt. Bootloader entsperrt. Odin ist Benötigt.": { en: "Modified Samsung J5 with new software. (Unofficial Custom ROM LineageOS Android 11 with Gapps) OEM unlocked. Bootloader unlocked. Odin required." },
+  "Microsoft Lumia 640 Modding": { en: "Microsoft Lumia 640 Modding" },
+  "Modifizierter Microsoft Lumia 640 mit neuer Software.(Bootloader entsperrt.) Jailbreak ist Benötigt. Guide: https://www.youtube.com/watch?v=Uz0npcZxet8&t=576s Es werden 2 Custom Softwares, Insterliert Per Appdloyer CMD Injector und Live Store damit funktioniert der Microsoft Store inkulusive custom Apps, Wie Youtbe oder Discord": { en: "Modified Microsoft Lumia 640 with new software. (Bootloader unlocked.) Jailbreak required. Guide: https://www.youtube.com/watch?v=Uz0npcZxet8&t=576s Two custom softwares are installed via Appdloyer CMD Injector and Live Store, allowing the Microsoft Store to function, including custom apps like YouTube or Discord." },
   //Nur mit Strom/Steckbrett
   "Lichtschaltung": { en: "Light Switch" },
   "Eine LED wird per Knopfdruck ausgeschaltet. Lässt man den Knopf los, geht die andere LED an.": { en: "One LED turns off when a button is pressed. Release the button and another LED turns on." },
@@ -366,7 +423,7 @@ function translate(text) {
   if (currentLanguage === 'de') return text;
   return translations[text]?.en || text;
 }
-//I Punkt
+
 const btn = document.getElementById("contactBtn");
 const card = document.getElementById("contactCard");
 btn.onclick = () => {
@@ -387,10 +444,9 @@ function makeChip(text, badgeText = null) {
   return chip;
 }
 
-// ===== STATIC PROFILE TEXT TRANSLATION =====
+
 function translateStaticTexts() {
 
-  // Subtitle
   const subtitle = document.querySelector('.profile-subtitle');
   if (subtitle) {
     subtitle.textContent = translate(
@@ -398,7 +454,7 @@ function translateStaticTexts() {
     );
   }
 
-  // Description
+  
   const description = document.querySelector('.profile-description');
   if (description) {
     description.textContent = translate(
@@ -413,10 +469,9 @@ if (mailText) {
   ) + ` <a href="mailto:Joshkao@protonmail.me">Joshkao@protonmail.me</a>`;
 }
 
-// Stats Labels (FIXED)
 document.querySelectorAll('.profile-stat-label').forEach(el => {
 
-  // Originaltext beim ersten Mal speichern
+  
   if (!el.dataset.original) {
     el.dataset.original = el.textContent.trim();
   }
@@ -436,12 +491,49 @@ function escapeHtml(s) {
     .replaceAll("'", "&#039;");
 }
 
+function injectProjectSlideAnimations() {
+  if (document.getElementById('project-slide-animations')) return;
+
+  const style = document.createElement('style');
+  style.id = 'project-slide-animations';
+  style.textContent = `
+    .project-category {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .project-category.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .project-card {
+      opacity: 0;
+      transform: translateY(30px) scale(0.98);
+      transition: opacity 0.45s ease, transform 0.45s ease;
+      will-change: transform, opacity;
+    }
+    .project-card.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    `;
+
+  document.head.appendChild(style);
+}
+
 function createProjectCard(project) {
   const card = document.createElement('div');
-  card.className = 'project-card';
+  card.className = 'project-card project-card-animated';
   card.tabIndex = 0;
   card.setAttribute('role', 'button');
   card.setAttribute('aria-label', translate(project.title) + ' ' + translate('Projekt öffnen'));
+
+  const truncateDescription = (text, maxLength = 100) => {
+    const translated = translate(text);
+    return translated.length > maxLength ? translated.substring(0, maxLength) + '...' : translated;
+  };
+
 card.innerHTML = `
   ${project.image ? 
     `<img src="${project.image}" alt="${translate(project.title)}" class="project-image">`
@@ -449,7 +541,7 @@ card.innerHTML = `
     `<div class="project-image placeholder">Kein Bild</div>`
   }
   <h3>${translate(project.title)}</h3>
-  <p>${translate(project.description)}</p>
+  <p>${truncateDescription(project.description)}</p>
   <small class="date">${project.date}</small>
 `;
   const specs = Array.isArray(project.specs) ? project.specs : [];
@@ -479,6 +571,13 @@ card.innerHTML = `
 let currentImages = [];
 let selectedIndex = 0;
 
+function linkifyText(text) {
+  const urlRegex = /(https?:\/\/[^\s]+)/g;
+  return text.replace(urlRegex, (url) => {
+    return `<a href="${url}" target="_blank" rel="noopener noreferrer">${url}</a>`;
+  });
+}
+
 function openModal(project) {
   currentImages = [];
 
@@ -502,9 +601,12 @@ function openModal(project) {
        </video>`
     : `<img id="main-img" src="${selected ? selected.src : ''}" alt="${translate(project.title)}" class="project-image">`;
 
+  const descriptionText = translate(project.description);
+  const linkedDescription = linkifyText(descriptionText);
+
   modalBody.innerHTML = `
     <h2 id="modalTitle">${translate(project.title)}</h2>
-    <p>${translate(project.description)}</p>
+    <p>${linkedDescription}</p>
     <ul>${(project.specs || []).map(s => `<li>${s}</li>`).join('')}</ul>
     <p class="date">${translate('Datum')}: ${project.date}</p>
     ${mediaHtml}
@@ -565,6 +667,8 @@ document.addEventListener('keydown', function(e) { if (e.key === "Escape" && mod
 
 function renderProjects(filter = '') {
   projectsDiv.innerHTML = '';
+  injectProjectSlideAnimations();
+
   for (const [category, projects] of Object.entries(projectCategories)) {
     const filtered = projects.filter(proj =>
       proj.title.toLowerCase().includes(filter.toLowerCase()) ||
@@ -577,19 +681,31 @@ function renderProjects(filter = '') {
     const h2 = document.createElement('h2'); h2.textContent = translate(category); catDiv.appendChild(h2);
 
     const container = document.createElement('div'); container.className = 'project-container';
-    filtered.forEach(proj => { container.appendChild(createProjectCard(proj)); });
+    filtered.forEach((proj, index) => {
+      const card = createProjectCard(proj);
+      card.style.transitionDelay = `${index * 60}ms`;
+      container.appendChild(card);
+    });
     catDiv.appendChild(container);
     projectsDiv.appendChild(catDiv);
+
+    requestAnimationFrame(() => {
+      catDiv.classList.add('is-visible');
+      const cards = catDiv.querySelectorAll('.project-card');
+      cards.forEach((card, index) => {
+        setTimeout(() => card.classList.add('is-visible'), index * 70);
+      });
+    });
   }
 }
 
 
-// Fade-In beim Laden
+
 document.addEventListener("DOMContentLoaded", () => {
   document.body.classList.add("loaded");
 });
 
-// Einklappbare Impressum Sections (nur wenn vorhanden)
+
 document.querySelectorAll(".imp-title").forEach(title => {
   title.addEventListener("click", () => {
     const content = title.nextElementSibling;
@@ -597,7 +713,7 @@ document.querySelectorAll(".imp-title").forEach(title => {
   });
 });
 
-// Scroll-To-Top Button (nur wenn vorhanden)
+
 const toTop = document.getElementById("toTop");
 
 if (toTop) {
@@ -627,7 +743,7 @@ document.addEventListener("keydown", (e) => {
 
 searchInput.addEventListener('input', (e) => { renderProjects(e.target.value); });
 
-/// Language toggle button handler
+/// Language toggle button 
 const langToggle = document.getElementById('langToggle');
 if (langToggle) {
   langToggle.addEventListener('click', () => {
@@ -635,7 +751,7 @@ if (langToggle) {
     langToggle.textContent = currentLanguage === 'de' ? '🇬🇧 EN' : '🇩🇪 DE';
 
     renderProjects(searchInput.value);
-    translateStaticTexts(); // 👈 WICHTIG
+    translateStaticTexts(); // 
   });
 }
 
